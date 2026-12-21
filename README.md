@@ -52,3 +52,11 @@ dotnet run -- freeze ProbeTrial\bin\Debug\net10.0\ProbeTrial.exe --key "HKCU\Sof
 - Không phát hiện check-online.
 - Files xác định thay đổi bằng size+mtime, không hash.
 - Registry `scan` chỉ quét `HKCU\Software` (`freeze` hỗ trợ `HKCU\` và `HKLM\` nếu có quyền ghi).
+
+
+<!-- thanhduykx-authorship -->
+## Authorship & Copyright
+
+**Thanh Duy-Steve Author** · [@thanhduykx](https://github.com/thanhduykx)
+
+Attribution and copyright information for original contributions is available in [AUTHORSHIP.md](AUTHORSHIP.md).
