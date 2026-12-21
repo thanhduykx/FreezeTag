@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 using System.Buffers.Binary;
 using System.Text;
 using FreezeTag.Core;

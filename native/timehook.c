@@ -1,3 +1,4 @@
+/* Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx */
 // FreezeTag time hook — patches IAT of every loaded module so the process
 // sees a frozen point in time instead of the real clock.
 //

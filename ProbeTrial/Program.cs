@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 // Probe app: mimics a trial app writing its "first run" + "last seen" timestamps.
 using Microsoft.Win32;
 

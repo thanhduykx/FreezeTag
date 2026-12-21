@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 # Builds native\timehook.c -> build\timehook.dll using zig cc (mingw-w64 target).
 $ErrorActionPreference = "Stop"
 
